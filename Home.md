@@ -20,3 +20,10 @@ L'Applicazione ***UNITOSTUDY*** permette all'utente di essere agevolato nello st
     <td>Copetti</td>
     <td>Camilla </td>
     <td>boh</td>
+</tr>
+  <tr>
+    <td>Germenia</td>
+    <td>Riccardo </td>
+    <td>boh</td>
+</tr>
+</table>
