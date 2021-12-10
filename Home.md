@@ -14,7 +14,7 @@ L'Applicazione ***UNITOSTUDY*** permette all'utente di essere agevolato nello st
   <tr>
     <td>Amore</td>
     <td>Federica</td>
-    <td>222603</td>
+    <td>bu</td>
   </tr>
   <tr>
     <td>Copetti</td>
