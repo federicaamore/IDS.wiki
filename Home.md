@@ -1,3 +1,3 @@
 ## Descrizione dell'applicazione
 
-L'Applicazione ***UNITOSTUDY*** permette ad un utente di essere agevolato nello studio, e gli consente di organizzare lo studio nel modo più efficiente possibile. 
+L'Applicazione ***UNITOSTUDY*** permette all'utente di essere agevolato nello studio, e gli consente di organizzarsi nel modo più efficiente possibile. Ha la possibilità di poter prenotare un esame, attraverso il collegamento con Esse3, e in seguito sincronizzare nel calendario la data e l'ora. Inoltre, consente di inserire delle schede di memoria in modo da agevolare il ripasso, e di creare cataloghi e note per suddividere i vari argomenti. Gli argomenti possono essere suddivisi in più categorie, e possono essere associati a colori differenti. 
