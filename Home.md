@@ -9,21 +9,21 @@ L'Applicazione ***UNITOSTUDY*** permette all'utente di essere agevolato nello st
   <tr>
     <th>Cognome</th>
     <th>Nome</th>
-    <th>Matricola</th>
+    
   </tr>
   <tr>
     <td>Amore</td>
     <td>Federica</td>
-    <td>bu</td>
+   
   </tr>
   <tr>
     <td>Copetti</td>
     <td>Camilla </td>
-    <td>boh</td>
+    
 </tr>
   <tr>
     <td>Germenia</td>
     <td>Riccardo </td>
-    <td>boh</td>
+    
 </tr>
 </table>
